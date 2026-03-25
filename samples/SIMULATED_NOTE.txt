@@ -1,0 +1,11 @@
+=== SECURITY INCIDENT SIMULATION ===
+
+This is a safe simulation.
+
+In real attacks, users may receive intimidating messages.
+This is only for educational purposes.
+
+Recommended actions:
+- isolate system
+- notify security team
+- analyze logs
